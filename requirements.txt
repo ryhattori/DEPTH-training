@@ -1,0 +1,13 @@
+# The training environment as it stands today; the versions at training time were not recorded.
+# Install PyTorch for your CUDA version first (https://pytorch.org).
+torch>=2.11
+timm>=1.0.30
+numpy>=2.4
+scipy>=1.17
+safetensors
+requests
+Pillow
+onnx
+onnxruntime
+tifffile
+opencv-python

@@ -1,0 +1,37 @@
+{
+ "backbone": "convnext_tiny",
+ "synth": [
+  "<root>\\data\\synth_v2"
+ ],
+ "allen": "<root>\\data\\allen_canvas_v1",
+ "init": null,
+ "start_step": 0,
+ "rewarm": 500,
+ "backbone_weights": "<root>\\weights\\dinov3_convnext_tiny_timm.pth",
+ "warmup": 1000,
+ "out": "<root>\\runs\\curve_d3t_rim",
+ "steps": 60000,
+ "bs": 24,
+ "lr": 0.0003,
+ "p_allen": 0.25,
+ "eval_every": 5000,
+ "keep_every": true,
+ "max_synth_shards": 1000,
+ "max_allen_shards": 100000,
+ "seed": 0,
+ "real_aug": true,
+ "atlas": "<root>\\data\\atlas",
+ "real_aug_p": 0.7,
+ "real_aug_frontal": true,
+ "real_aug_bulb": true,
+ "real_aug_touch": 0.0,
+ "real_aug_lab": 0.4,
+ "real_aug_lab_kinds": [
+  "rim"
+ ],
+ "real_aug_flatten": 0.0,
+ "allen_bulb_p": 0.15,
+ "allen_front_p": 0.3,
+ "prefetch": 2,
+ "clean_allen": 0.25
+}

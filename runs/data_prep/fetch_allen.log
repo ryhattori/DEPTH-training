@@ -1,0 +1,370 @@
+ish: 5939 coronal data sets with a 3-D alignment
+conn: 2331 coronal data sets with a 3-D alignment
+[1/260] data set 402 (ish, train): 56 new images
+[2/260] data set 71717165 (ish, train): 107 new images
+[3/260] data set 323586 (ish, train): 43 new images
+[4/260] data set 74658241 (ish, val): 59 new images
+[5/260] data set 654925 (ish, train): 97 new images
+[6/260] data set 71958881 (ish, train): 60 new images
+[7/260] data set 71620271 (ish, train): 59 new images
+[8/260] data set 2743 (ish, train): 52 new images
+[9/260] data set 71699701 (ish, test): 60 new images
+[10/260] data set 75080997 (ish, test): 60 new images
+[11/260] data set 70813925 (ish, train): 115 new images
+[12/260] data set 75084472 (ish, train): 60 new images
+[13/260] data set 72068921 (ish, train): 60 new images
+[14/260] data set 70301277 (ish, train): 116 new images
+[15/260] data set 75080633 (ish, train): 58 new images
+[16/260] data set 73594687 (ish, train): 60 new images
+[17/260] data set 74047878 (ish, train): 51 new images
+[18/260] data set 276273 (ish, test): 51 new images
+[19/260] data set 356087 (ish, train): 47 new images
+[20/260] data set 74988455 (ish, train): 57 new images
+[21/260] data set 77442329 (ish, train): 59 new images
+[22/260] data set 71836325 (ish, train): 60 new images
+[23/260] data set 71174706 (ish, test): 60 new images
+[24/260] data set 77332102 (ish, val): 49 new images
+[25/260] data set 121099 (ish, train): 47 new images
+[26/260] data set 74957897 (ish, train): 55 new images
+[27/260] data set 73771239 (ish, train): 55 new images
+[28/260] data set 73985995 (ish, train): 60 new images
+[29/260] data set 74272918 (ish, train): 56 new images
+[30/260] data set 1327 (ish, train): 56 new images
+[31/260] data set 74451845 (ish, train): 60 new images
+[32/260] data set 72120506 (ish, val): 60 new images
+[33/260] data set 73520966 (ish, train): 57 new images
+[34/260] data set 1329 (ish, train): 42 new images
+[35/260] data set 71836843 (ish, train): 60 new images
+[36/260] data set 355883 (ish, train): 48 new images
+[37/260] data set 75042261 (ish, train): 59 new images
+[38/260] data set 71269795 (ish, train): 60 new images
+[39/260] data set 75147763 (ish, val): 113 new images
+[40/260] data set 74812544 (ish, train): 60 new images
+[41/260] data set 73475489 (ish, val): 60 new images
+[42/260] data set 841 (ish, train): 54 new images
+[43/260] data set 1496 (ish, train): 47 new images
+[44/260] data set 74658239 (ish, train): 60 new images
+[45/260] data set 72129245 (ish, train): 60 new images
+[46/260] data set 74819686 (ish, train): 58 new images
+[47/260] data set 74988454 (ish, train): 58 new images
+[48/260] data set 74405003 (ish, test): 60 new images
+[49/260] data set 74750497 (ish, train): 59 new images
+[50/260] data set 74963331 (ish, train): 60 new images
+[51/260] data set 71782427 (ish, train): 60 new images
+[52/260] data set 1571 (ish, train): 56 new images
+[53/260] data set 71868610 (ish, train): 60 new images
+[54/260] data set 112646460 (ish, train): 55 new images
+[55/260] data set 75934916 (ish, train): 59 new images
+[56/260] data set 71670479 (ish, train): 58 new images
+[57/260] data set 76090455 (ish, train): 60 new images
+[58/260] data set 72069589 (ish, train): 60 new images
+[59/260] data set 77863803 (ish, train): 57 new images
+[60/260] data set 67810541 (ish, train): 106 new images
+[61/260] data set 846 (ish, train): 56 new images
+[62/260] data set 74272037 (ish, train): 56 new images
+[63/260] data set 67850953 (ish, train): 54 new images
+[64/260] data set 293463 (ish, val): 54 new images
+[65/260] data set 74272477 (ish, val): 56 new images
+[66/260] data set 70961330 (ish, train): 60 new images
+[67/260] data set 75651180 (ish, train): 56 new images
+[68/260] data set 75551477 (ish, train): 57 new images
+[69/260] data set 74583119 (ish, train): 60 new images
+[70/260] data set 79591689 (ish, train): 57 new images
+[71/260] data set 2367 (ish, train): 54 new images
+[72/260] data set 77907677 (ish, train): 55 new images
+[73/260] data set 73994713 (ish, train): 55 new images
+[74/260] data set 112196048 (ish, train): 54 new images
+[75/260] data set 71064051 (ish, train): 117 new images
+[76/260] data set 75093428 (ish, train): 59 new images
+[77/260] data set 74357580 (ish, train): 94 new images
+[78/260] data set 73929868 (ish, val): 54 new images
+[79/260] data set 73997147 (ish, train): 59 new images
+[80/260] data set 75093749 (ish, train): 60 new images
+[81/260] data set 73788094 (ish, train): 111 new images
+[82/260] data set 67936207 (ish, train): 56 new images
+[83/260] data set 72109262 (ish, train): 57 new images
+[84/260] data set 72340221 (ish, train): 60 new images
+[85/260] data set 74988711 (ish, train): 52 new images
+[86/260] data set 1786 (ish, train): 53 new images
+[87/260] data set 74363343 (ish, train): 49 new images
+[88/260] data set 74317446 (ish, train): 60 new images
+[89/260] data set 73473262 (ish, train): 60 new images
+[90/260] data set 70916882 (ish, val): 60 new images
+[91/260] data set 1187 (ish, train): 56 new images
+[92/260] data set 73817434 (ish, train): 117 new images
+[93/260] data set 74047842 (ish, val): 57 new images
+[94/260] data set 71946564 (ish, train): 60 new images
+[95/260] data set 74272917 (ish, train): 49 new images
+[96/260] data set 74881878 (ish, val): 55 new images
+[97/260] data set 70230058 (ish, test): 60 new images
+[98/260] data set 70917176 (ish, train): 60 new images
+[99/260] data set 74047888 (ish, train): 57 new images
+[100/260] data set 73987294 (ish, train): 57 new images
+[101/260] data set 74963468 (ish, train): 60 new images
+[102/260] data set 73839376 (ish, train): 59 new images
+[103/260] data set 71920509 (ish, val): 59 new images
+[104/260] data set 74882195 (ish, train): 58 new images
+[105/260] data set 71174194 (ish, train): 60 new images
+[106/260] data set 74819258 (ish, train): 60 new images
+[107/260] data set 69974094 (ish, train): 60 new images
+[108/260] data set 266 (ish, train): 53 new images
+[109/260] data set 74863240 (ish, train): 60 new images
+[110/260] data set 72069331 (ish, val): 58 new images
+[111/260] data set 71064080 (ish, train): 116 new images
+[112/260] data set 70181435 (ish, train): 60 new images
+[113/260] data set 77869144 (ish, train): 56 new images
+[114/260] data set 1605 (ish, train): 53 new images
+[115/260] data set 73911400 (ish, val): 60 new images
+[116/260] data set 74075029 (ish, val): 60 new images
+[117/260] data set 227165 (ish, val): 50 new images
+[118/260] data set 74472691 (ish, train): 60 new images
+[119/260] data set 71063735 (ish, train): 119 new images
+[120/260] data set 75146002 (ish, train): 59 new images
+[121/260] data set 71358663 (ish, test): 113 new images
+[122/260] data set 74047410 (ish, train): 112 new images
+[123/260] data set 70805934 (ish, train): 102 new images
+[124/260] data set 71670715 (ish, val): 57 new images
+[125/260] data set 75077281 (ish, train): 60 new images
+[126/260] data set 73520977 (ish, test): 60 new images
+[127/260] data set 71670701 (ish, train): 59 new images
+[128/260] data set 71029979 (ish, train): 60 new images
+[129/260] data set 73520995 (ish, train): 56 new images
+[130/260] data set 322964 (ish, test): 51 new images
+[131/260] data set 72109070 (ish, test): 60 new images
+[132/260] data set 70636624 (ish, train): 58 new images
+[133/260] data set 71836879 (ish, train): 58 new images
+[134/260] data set 1655 (ish, train): 56 new images
+[135/260] data set 1253 (ish, train): 56 new images
+[136/260] data set 108 (ish, train): 56 new images
+[137/260] data set 71924480 (ish, test): 58 new images
+[138/260] data set 71670705 (ish, train): 57 new images
+[139/260] data set 2181 (ish, val): 56 new images
+[140/260] data set 70634407 (ish, val): 120 new images
+[141/260] data set 70743906 (ish, train): 113 new images
+[142/260] data set 74882585 (ish, train): 55 new images
+[143/260] data set 1699 (ish, train): 54 new images
+[144/260] data set 293682 (ish, train): 48 new images
+[145/260] data set 830 (ish, train): 52 new images
+[146/260] data set 75042236 (ish, train): 57 new images
+[147/260] data set 72103843 (ish, train): 58 new images
+[148/260] data set 74800914 (ish, train): 60 new images
+[149/260] data set 356861 (ish, val): 56 new images
+[150/260] data set 67936016 (ish, train): 51 new images
+[151/260] data set 1683 (ish, train): 56 new images
+[152/260] data set 2226 (ish, train): 56 new images
+[153/260] data set 1697 (ish, val): 53 new images
+[154/260] data set 74881275 (ish, val): 116 new images
+[155/260] data set 70849471 (ish, train): 60 new images
+[156/260] data set 73994720 (ish, train): 57 new images
+[157/260] data set 74988734 (ish, train): 59 new images
+[158/260] data set 70927829 (ish, train): 112 new images
+[159/260] data set 72128753 (ish, train): 60 new images
+[160/260] data set 74581443 (ish, train): 53 new images
+[161/260] data set 74404803 (ish, train): 60 new images
+[162/260] data set 645 (ish, train): 52 new images
+[163/260] data set 76115726 (ish, train): 52 new images
+[164/260] data set 70087063 (ish, train): 60 new images
+[165/260] data set 77393800 (ish, train): 58 new images
+[166/260] data set 1984 (ish, train): 56 new images
+[167/260] data set 72007750 (ish, train): 110 new images
+[168/260] data set 70616019 (ish, train): 120 new images
+[169/260] data set 75000204 (ish, test): 59 new images
+[170/260] data set 70832391 (ish, train): 60 new images
+[171/260] data set 71868642 (ish, train): 60 new images
+[172/260] data set 79587728 (ish, train): 59 new images
+[173/260] data set 74882636 (ish, train): 58 new images
+[174/260] data set 74330781 (ish, train): 60 new images
+[175/260] data set 72007562 (ish, val): 120 new images
+[176/260] data set 77887874 (ish, train): 51 new images
+[177/260] data set 70901652 (ish, test): 60 new images
+[178/260] data set 71924238 (ish, train): 60 new images
+[179/260] data set 247974 (ish, train): 51 new images
+[180/260] data set 79591687 (ish, train): 53 new images
+[181/260] data set 75988600 (ish, train): 51 new images
+[182/260] data set 71924215 (ish, train): 60 new images
+[183/260] data set 2719 (ish, train): 56 new images
+[184/260] data set 71772927 (ish, train): 60 new images
+[185/260] data set 772 (ish, train): 50 new images
+[186/260] data set 73907503 (ish, val): 59 new images
+[187/260] data set 74511924 (ish, train): 113 new images
+[188/260] data set 75551001 (ish, val): 60 new images
+[189/260] data set 70562103 (ish, train): 118 new images
+[190/260] data set 72557411 (ish, train): 59 new images
+[191/260] data set 2093 (ish, train): 56 new images
+[192/260] data set 75041538 (ish, train): 60 new images
+[193/260] data set 73553956 (ish, train): 60 new images
+[194/260] data set 73544970 (ish, train): 60 new images
+[195/260] data set 72081516 (ish, train): 118 new images
+[196/260] data set 71015813 (ish, train): 116 new images
+[197/260] data set 479 (ish, train): 56 new images
+[198/260] data set 73931409 (ish, train): 59 new images
+[199/260] data set 72128779 (ish, train): 60 new images
+[200/260] data set 71958913 (ish, train): 60 new images
+[201/260] data set 554650901 (conn, val): 140 new images
+[202/260] data set 180525136 (conn, train): 140 new images
+[203/260] data set 263553934 (conn, train): 140 new images
+[204/260] data set 168229113 (conn, train): 140 new images
+[205/260] data set 293431163 (conn, train): 140 new images
+[206/260] data set 552284594 (conn, train): 140 new images
+[207/260] data set 146470726 (conn, train): 140 new images
+[208/260] data set 556341848 (conn, test): 140 new images
+[209/260] data set 538078619 (conn, train): 140 new images
+[210/260] data set 287601100 (conn, train): 140 new images
+[211/260] data set 159330030 (conn, train): 140 new images
+[212/260] data set 126909424 (conn, train): 140 new images
+[213/260] data set 272969333 (conn, val): 140 new images
+[214/260] data set 301210208 (conn, train): 140 new images
+[215/260] data set 100140949 (conn, train): 140 new images
+[216/260] data set 530018580 (conn, train): 140 new images
+[217/260] data set 293942188 (conn, test): 140 new images
+[218/260] data set 156546627 (conn, test): 140 new images
+[219/260] data set 160153696 (conn, train): 140 new images
+[220/260] data set 522774776 (conn, train): 140 new images
+[221/260] data set 294040662 (conn, train): 140 new images
+[222/260] data set 125832322 (conn, train): 140 new images
+[223/260] data set 181819064 (conn, train): 140 new images
+[224/260] data set 304947804 (conn, train): 140 new images
+[225/260] data set 292172846 (conn, train): 140 new images
+[226/260] data set 157550122 (conn, train): 140 new images
+[227/260] data set 166459778 (conn, train): 140 new images
+[228/260] data set 176429574 (conn, train): 140 new images
+[229/260] data set 167656152 (conn, train): 140 new images
+[230/260] data set 175265301 (conn, train): 140 new images
+[231/260] data set 127711098 (conn, train): 140 new images
+[232/260] data set 249402048 (conn, test): 140 new images
+[233/260] data set 139426984 (conn, train): 140 new images
+[234/260] data set 307909888 (conn, train): 140 new images
+[235/260] data set 305487964 (conn, train): 140 new images
+[236/260] data set 530008580 (conn, train): 140 new images
+[237/260] data set 157063781 (conn, test): 140 new images
+[238/260] data set 592391705 (conn, val): 140 new images
+[239/260] data set 266174045 (conn, train): 140 new images
+[240/260] data set 182341627 (conn, train): 140 new images
+[241/260] data set 125801739 (conn, train): 140 new images
+[242/260] data set 575216368 (conn, train): 140 new images
+[243/260] data set 287666431 (conn, train): 140 new images
+[244/260] data set 266837456 (conn, train): 140 new images
+[245/260] data set 614094233 (conn, train): 140 new images
+[246/260] data set 288264753 (conn, train): 140 new images
+[247/260] data set 308395312 (conn, test): 140 new images
+[248/260] data set 272829745 (conn, val): 140 new images
+[249/260] data set 155737254 (conn, train): 140 new images
+[250/260] data set 265928489 (conn, train): 140 new images
+[251/260] data set 303578324 (conn, train): 140 new images
+[252/260] data set 266643194 (conn, test): 140 new images
+[253/260] data set 183618845 (conn, train): 140 new images
+[254/260] data set 299623794 (conn, train): 140 new images
+[255/260] data set 287714903 (conn, test): 140 new images
+[256/260] data set 301324895 (conn, train): 140 new images
+[257/260] data set 167793416 (conn, train): 140 new images
+[258/260] data set 301616660 (conn, train): 140 new images
+[259/260] data set 158373181 (conn, train): 140 new images
+[260/260] data set 113443572 (conn, train): 140 new images
+downloading 21225 images
+  200/21225
+  400/21225
+  600/21225
+  800/21225
+  1000/21225
+  1200/21225
+  1400/21225
+  1600/21225
+  1800/21225
+  2000/21225
+  2200/21225
+  2400/21225
+  2600/21225
+  2800/21225
+  3000/21225
+  3200/21225
+  3400/21225
+  3600/21225
+  3800/21225
+  4000/21225
+  4200/21225
+  4400/21225
+  4600/21225
+  4800/21225
+  5000/21225
+  5200/21225
+  5400/21225
+  5600/21225
+  5800/21225
+  6000/21225
+  6200/21225
+  6400/21225
+  6600/21225
+  6800/21225
+  7000/21225
+  7200/21225
+  7400/21225
+  7600/21225
+  7800/21225
+  8000/21225
+  8200/21225
+  8400/21225
+  8600/21225
+  8800/21225
+  9000/21225
+  9200/21225
+  9400/21225
+  9600/21225
+  9800/21225
+  10000/21225
+  10200/21225
+  10400/21225
+  10600/21225
+  10800/21225
+  11000/21225
+  11200/21225
+  11400/21225
+  11600/21225
+  11800/21225
+  12000/21225
+  12200/21225
+  12400/21225
+  12600/21225
+  12800/21225
+  13000/21225
+  13200/21225
+  13400/21225
+  13600/21225
+  13800/21225
+  14000/21225
+  14200/21225
+  14400/21225
+  14600/21225
+  14800/21225
+  15000/21225
+  15200/21225
+  15400/21225
+  15600/21225
+  15800/21225
+  16000/21225
+  16200/21225
+  16400/21225
+  16600/21225
+  16800/21225
+  17000/21225
+  17200/21225
+  17400/21225
+  17600/21225
+  17800/21225
+  18000/21225
+  18200/21225
+  18400/21225
+  18600/21225
+  18800/21225
+  19000/21225
+  19200/21225
+  19400/21225
+  19600/21225
+  19800/21225
+  20000/21225
+  20200/21225
+  20400/21225
+  20600/21225
+  20800/21225
+  21000/21225
+  21200/21225
+done: 21225 downloaded, 0 failed

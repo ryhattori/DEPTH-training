@@ -1,0 +1,2 @@
+tissue_head_c16d2 wrote no args.json and its console log was not kept.
+Settings: see ../../README.md, "Commands", step 6 (from the checkpoint: base runs\curve_d3t_rim\swa.pt, ch 16, down 2; code defaults otherwise).
