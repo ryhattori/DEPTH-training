@@ -9,7 +9,7 @@ itself.
 
 ## What DEPTH ships, and where each part is trained here
 
-DEPTH's model release holds two files.
+DEPTH comes with two network files, in its package (`depth_registration/weights/model-v0.5.0`).
 
 - `stage_a.onnx`, the section network (DEPTH-section). It is the coordinate network with a side head and a mask head.
 - `slide_seg.onnx`, the slide network (DEPTH-slide).
@@ -97,7 +97,7 @@ The shipped checkpoint is `runs/rim_sideaux/step_10000.pt`.
 
 - This run wrote no `args.json`. `--ch 16 --down 2` and the base checkpoint are read from its checkpoint, and the
   other settings are the code's defaults (3,000 steps, `--um-per-px 1.689`).
-- It was trained on 56 hand-corrected tissue outlines of one series of our own sections.
+- It was trained on 56 hand-corrected tissue outlines of a series of sections of one mouse brain.
 
 **7. Slide network** (`code/slide_network`; the launch script is `runs/slide_v8/launch_v8.ps1`)
 
@@ -106,8 +106,8 @@ The shipped checkpoint is `runs/rim_sideaux/step_10000.pt`.
     python tools/train_slide_seg.py --cache data/slide_series_v8 --out runs/slide_v8 --steps 50000 --batch 8 --crop 768 \
         --workers 16 --val-every 2000 --n-val 40 --real data/real_slides --p-real 0.3 --p-touch 0.25 --p-pack-up 0.25
 
-- `data/real_slides` is made by `tools/real_slide_targets.py` from 12 of our own slides whose sections were grouped
-  by hand, 8 trained on and 4 held out.
+- `data/real_slides` is made by `tools/real_slide_targets.py` from 12 whole slides of mouse brain sections, grouped into
+  sections by hand: 8 trained on and 4 held out.
 - The shipped checkpoint is `runs/slide_v8/final.pt`.
 
 **8. Export**
@@ -125,12 +125,11 @@ exact versions at training time was not recorded. Training the coordinate networ
 ## What is not here
 
 - **Data.** The Allen images and atlas volumes are downloaded by the scripts from the Allen Institute, under its
-  terms. The training caches are made by the scripts. Our own sections, their corrected outlines and the grouped
-  slides are not in this repository.
-- **Weights.** No checkpoint or ONNX file is included. The shipped networks are a release asset of DEPTH, and the
+  terms. The training caches are made by the scripts. The mouse brain sections, their corrected outlines and the
+  hand-grouped slides used in steps 6 and 7 are not in this repository.
+- **Weights.** No checkpoint or ONNX file is included. The shipped networks come with DEPTH, in its package, and the
   DINOv3 starting weights come from their provider under the DINOv3 License.
-- **Evaluation, ablation and figure code.** These are in
-  [FathomScan-DEPTH-paper](https://github.com/ryhattori/FathomScan-DEPTH-paper).
+- **Evaluation, ablation and figure code.** These will be released with the manuscript.
 
 ## Licence
 
